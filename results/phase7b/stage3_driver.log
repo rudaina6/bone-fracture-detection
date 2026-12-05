@@ -1,0 +1,21 @@
+[2026-11-23 15:52:40] start stage1: --stage1
+[2026-11-23 16:01:05] end stage1 exit 0
+[2026-11-23 16:01:06] start cv_fold0: --cv-fold 0
+[2026-11-23 16:28:52] end cv_fold0 exit 0
+[2026-11-23 16:28:52] start cv_fold1: --cv-fold 1
+[2026-11-23 16:49:08] end cv_fold1 exit 0
+[2026-11-23 16:49:09] start cv_fold2: --cv-fold 2
+[2026-11-23 17:10:08] end cv_fold2 exit 0
+[2026-11-23 17:10:08] start cv_fold3: --cv-fold 3
+[2026-11-23 17:31:42] end cv_fold3 exit 0
+[2026-11-23 17:31:42] start cv_fold4: --cv-fold 4
+[2026-11-23 17:49:51] end cv_fold4 exit 0
+[2026-11-23 17:49:52] start select: --select
+[2026-11-23 17:52:40] end select exit 0
+[2026-11-23 17:52:40] start final_params: --final-params
+[2026-11-23 18:13:25] end final_params exit 0
+{'fold_cfgs': [{'max_leaf_nodes': 63, 'min_samples_leaf': 20}, {'max_leaf_nodes': 63, 'min_samples_leaf': 20}, {'max_leaf_nodes': 63, 'min_samples_leaf': 20}, {'max_leaf_nodes': 63, 'min_samples_leaf': 20}, {'max_leaf_nodes': 63, 'min_samples_leaf': 20}], 'final_cfg': {'max_leaf_nodes': 63, 'min_samples_leaf': 20}, 'fold_C': [0.1, 0.1, 0.1, 0.1, 0.1], 'final_C': 0.1}
+threshold CV needed: 0
+[2026-11-23 18:13:32] start summarize: --summarize
+[2026-11-23 18:21:16] end summarize exit 0
+[2026-11-23 18:21:16] ALL DONE
