@@ -1,0 +1,7 @@
+region,n_boxes,in_proposals,above_cutoff
+hand,389,336,69
+hip,49,36,2
+leg,250,198,32
+other,10,6,1
+overall,748,609,104
+shoulder,50,33,0

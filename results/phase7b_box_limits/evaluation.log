@@ -1,0 +1,23 @@
+Fold 0: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 0, 'boxes': 6540, 'same_box': 6540, 'exact_score_and_box': 6540, 'max_abs_score_diff_on_same_boxes': 0.0}
+Fold 1: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 1, 'boxes': 6530, 'same_box': 527, 'exact_score_and_box': 0, 'max_abs_score_diff_on_same_boxes': 0.3364214259628218}
+Fold 2: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 2, 'boxes': 6530, 'same_box': 622, 'exact_score_and_box': 0, 'max_abs_score_diff_on_same_boxes': 0.5247477905043559}
+Fold 3: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 3, 'boxes': 6530, 'same_box': 6530, 'exact_score_and_box': 6530, 'max_abs_score_diff_on_same_boxes': 0.0}
+Fold 4: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 4, 'boxes': 6530, 'same_box': 540, 'exact_score_and_box': 0, 'max_abs_score_diff_on_same_boxes': 0.484390030888091}
+The replay differs from the archived reranker on some folds. All limits use the same replay scores.
+ region  box_limit  n_images  n_boxes  tp50  fp50  det_count  max_matches50  ap50_fold_mean  ap50_95_fold_mean  recall50  precision50  fp_per_image  max_recall50_without_cutoff
+overall          1      3266      748    67   512        579             95         0.02553            0.00517   0.08957      0.11572       0.15677                      0.12701
+overall          5      3266      748    81   774        855            186         0.02991            0.00594   0.10829      0.09474       0.23699                      0.24866
+overall         10      3266      748    81   829        910            222         0.02940            0.00583   0.10829      0.08901       0.25383                      0.29679
+overall         15      3266      748    81   860        941            234         0.02885            0.00573   0.10829      0.08608       0.26332                      0.31283
+overall         20      3266      748    81   877        958            239         0.02848            0.00565   0.10829      0.08455       0.26852                      0.31952
+overall         30      3266      748    81   898        979            251         0.02807            0.00557   0.10829      0.08274       0.27495                      0.33556
+overall         50      3266      748    81   938       1019            274         0.02758            0.00547   0.10829      0.07949       0.28720                      0.36631
+overall        100      3266      748    81   956       1037            299         0.02749            0.00545   0.10829      0.07811       0.29271                      0.39973
+Before suppression:
+  region  n_boxes  in_proposals  above_cutoff
+    hand      389           336            69
+     hip       49            36             2
+     leg      250           198            32
+   other       10             6             1
+ overall      748           609           104
+shoulder       50            33             0

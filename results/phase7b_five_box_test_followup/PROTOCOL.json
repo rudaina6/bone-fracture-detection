@@ -1,0 +1,58 @@
+{
+  "label": "post-hoc follow-up on the previously used FracAtlas test set",
+  "method": "Exact prefix of archived greedy-NMS detections. No retraining or new model inference.",
+  "archived_model": {
+    "variant": "H-wc",
+    "cfg": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "calibration": null,
+    "stage1_C": 0.1,
+    "threshold": 0.9694119744214414,
+    "k_prop": 1000,
+    "neg_ratio": 10,
+    "nms_iou": 0.3,
+    "keep_per_image": 10
+  },
+  "followup_keep_per_image": 5,
+  "cohorts": [
+    "all",
+    "without_known_near_duplicates"
+  ],
+  "groups": [
+    "overall",
+    "hand",
+    "leg",
+    "hip",
+    "shoulder"
+  ],
+  "primary_metric": "AP@50 for cap five and paired difference from archived cap ten",
+  "secondary_metrics": [
+    "ap50_95",
+    "recall",
+    "precision",
+    "f1",
+    "recall_iou30",
+    "true_boxes",
+    "false_boxes",
+    "false_boxes_per_image"
+  ],
+  "bootstrap": {
+    "method": "paired image resampling within each displayed group and cohort",
+    "resamples": 2000,
+    "seed": 0,
+    "confidence": 0.95
+  },
+  "input_sha256": {
+    "src\\phase7b_five_box_test_followup.py": "17b49492b6360b52257c0d0b9693fd830740460d1085c68912a63e4c4087fc04",
+    "results\\phase7b\\TEST_EVALUATED.json": "7c2cf5a6102d45f38247948178b433d45e53cc5541fd37523062e297c325d863",
+    "results\\phase7b\\test_detections.csv": "f8fa3a0eb506a0edb435469bdb39dca830e8579cecb1daf8644bc663b7643665",
+    "results\\phase7b\\test_train_duplicates.json": "54d4e1cca327b395153387c9ab78dd5920085e167d90e5ae91a4970912890e23",
+    "data\\master.csv": "afc0394eabb7a4e89231185a5d7afcf4d5fe5f51e6210812518bee4ef2725ec4",
+    "results\\splits.csv": "a8e88e03745b689c2d33e2d9344b8f10be110c7238855db5027c6443b50a70cb",
+    "results\\tables\\phase7b_test_localizer.csv": "23f7095dfcab358f3b05f62162690a184b7da28cd76378d56d9e567f84c6e84f",
+    "results\\tables\\phase7b_test_localizer_dedup.csv": "24a5f12290da51a63e6e0bde4b06632d25f489816dcb10e5c4d7594bc648a77a"
+  },
+  "frozen_at_utc": "2026-12-05T08:55:53+00:00"
+}

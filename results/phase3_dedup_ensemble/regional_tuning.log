@@ -1,0 +1,39 @@
+C:\University\Semester 5\Machine Learning\Project\bone-fracture\src\phase3_dedup_ensemble_regional_tuning.py:27: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  shared = pd.read_csv(CALIBRATION).set_index(["fold", "weight_split"], verify_integrity=True)
+  region    model  pr_auc_fold_mean  roc_auc_fold_mean  tp  fp   recall
+ overall   phase3          0.572886           0.814937 429 915 0.792976
+ overall ensemble          0.584992           0.819640 426 946 0.787431
+ overall regional          0.567384           0.805193 419 954 0.774492
+    hand   phase3          0.620264           0.754338 240 366 0.824742
+    hand ensemble          0.626722           0.758570 248 442 0.852234
+    hand regional          0.619250           0.748559 227 353 0.780069
+     leg   phase3          0.531158           0.832930 118 375 0.746835
+     leg ensemble          0.555928           0.843555 123 405 0.778481
+     leg regional          0.563157           0.847019 125 436 0.791139
+     hip   phase3          0.483611           0.750476  32  81 0.727273
+     hip ensemble          0.532411           0.776323  24  40 0.545455
+     hip regional          0.482731           0.732844  33  84 0.750000
+shoulder   phase3          0.636385           0.801382  39  93 0.812500
+shoulder ensemble          0.627419           0.773929  31  59 0.645833
+shoulder regional          0.619867           0.786754  34  81 0.708333
+
+Regional weight distribution
+          min  median  max
+region
+hand      0.1    0.50  0.9
+hip       0.0    0.50  1.0
+leg       0.2    0.50  0.9
+shoulder  0.0    0.25  0.8
+
+Paired PR-AUC differences
+  region          comparison metric  resamples_requested      diff        lo        hi  p_two_sided
+ overall   regional - phase3 pr_auc                 2000 -0.005502 -0.026936  0.016597        0.644
+ overall regional - ensemble pr_auc                 2000 -0.017607 -0.034689 -0.001256        0.036
+    hand   regional - phase3 pr_auc                 2000 -0.001014 -0.026246  0.025825        0.976
+    hand regional - ensemble pr_auc                 2000 -0.007472 -0.028125  0.011880        0.483
+     leg   regional - phase3 pr_auc                 2000  0.031999  0.000829  0.061475        0.044
+     leg regional - ensemble pr_auc                 2000  0.007229 -0.016023  0.028014        0.593
+     hip   regional - phase3 pr_auc                 2000 -0.000881 -0.113666  0.102249        0.965
+     hip regional - ensemble pr_auc                 2000 -0.049680 -0.115650  0.019533        0.170
+shoulder   regional - phase3 pr_auc                 2000 -0.016518 -0.081648  0.046218        0.676
+shoulder regional - ensemble pr_auc                 2000 -0.007552 -0.052787  0.037568        0.862

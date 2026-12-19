@@ -1,0 +1,16 @@
+Matched training-fold cohort: {'original_images': 3266, 'original_fractured': 576, 'removed_images': 28, 'removed_boxes': 35, 'retained_images': 3238, 'retained_fractured': 548, 'retained_boxes': 713}
+Dedup stage 1 not0: 649 scored images
+Dedup stage 1 not1: 649 scored images
+Dedup stage 1 not2: 646 scored images
+Dedup stage 1 not3: 648 scored images
+Dedup stage 1 not4: 646 scored images
+Dedup stage 1 not01: 1298 scored images
+Dedup stage 1 not02: 1295 scored images
+Dedup stage 1 not03: 1297 scored images
+Dedup stage 1 not04: 1295 scored images
+Dedup stage 1 not12: 1295 scored images
+Dedup stage 1 not13: 1297 scored images
+Dedup stage 1 not14: 1295 scored images
+Dedup stage 1 not23: 1294 scored images
+Dedup stage 1 not24: 1292 scored images
+Dedup stage 1 not34: 1294 scored images

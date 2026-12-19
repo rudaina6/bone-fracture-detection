@@ -1,0 +1,9 @@
+Fold 0: fitting HGB with 676 features on 30,272 rows
+Fold 0: fitted model ready in 368s
+Fold 0: saved 654,000 pre-suppression scores in 445s
+Fold 2: fitting HGB with 676 features on 30,833 rows
+Fold 2: fitted model ready in 315s
+Fold 2: saved 653,000 pre-suppression scores in 397s
+Fold 4: fitting HGB with 676 features on 30,756 rows
+Fold 4: fitted model ready in 264s
+Fold 4: saved 653,000 pre-suppression scores in 286s

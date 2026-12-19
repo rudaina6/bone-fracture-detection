@@ -1,0 +1,9 @@
+{
+  "original_images": 3266,
+  "original_fractured": 576,
+  "removed_images": 28,
+  "removed_boxes": 35,
+  "retained_images": 3238,
+  "retained_fractured": 548,
+  "retained_boxes": 713
+}

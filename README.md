@@ -111,9 +111,24 @@ Outputs go to `results/phase7b/`, `results/tables/phase7b_*.csv` and `results/fi
 | `data/` | FracAtlas images and labels (not committed) |
 | `notebooks/` | EDA and experiments |
 | `src/` | feature extraction, evaluation helpers |
-| `features/` | saved feature matrices (not committed) |
+| `features/` | generated feature matrices, models, and scores (not committed) |
 | `results/` | experiment log, tables, figures |
 | `docs/` | design note, report drafts |
+
+## Training-fold follow-up experiments
+
+Each note documents the training-fold procedure, rerun commands, and summary tables.
+
+- [Training-fold audit](docs/training_fold_audit.md)
+- [Phase 7b box-limit sweep and held-out follow-up](docs/phase7b_box_limits.md)
+- [Finer-window reranker](docs/phase7b_fine_reranker.md)
+- [Deduplication robustness retrain](docs/phase7b_dedup_retrain.md)
+- [Cascade ablation](docs/phase7b_cascade_ablation.md)
+- [Phase 3 and localization ensemble](docs/phase3_dedup_ensemble.md)
+
+Each experiment has a run folder in `results/` and headline tables in `results/tables/`.
+To rerun the score-based evaluations, retain the local pre-suppression scores in
+`features/<experiment>/scores/`. Git ignores generated artifacts in `features/`.
 
 ## Experiment log
 Log every run in `results/experiment_log.csv`

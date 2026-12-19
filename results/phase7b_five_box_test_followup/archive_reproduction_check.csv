@@ -1,0 +1,11 @@
+cohort,region,n_images,n_boxes,max_abs_difference_vs_archive
+all,overall,817,176,3.6363636363723195e-06
+all,hand,256,95,4.83870967742106e-06
+all,leg,425,53,4.150943396230566e-06
+all,hip,64,11,3.846153846132072e-06
+all,shoulder,67,14,4.489795918369288e-06
+without_known_near_duplicates,overall,791,171,4.605133178760962e-06
+without_known_near_duplicates,hand,240,90,4.820266670581448e-06
+without_known_near_duplicates,leg,415,53,4.150943396230566e-06
+without_known_near_duplicates,hip,64,11,3.846153846132072e-06
+without_known_near_duplicates,shoulder,67,14,4.489795918369288e-06

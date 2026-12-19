@@ -1,0 +1,13 @@
+{
+  "archived_and_replayed_match": false,
+  "archived": {
+    "ap50_fold_mean": 0.03213,
+    "recall50": 0.11364,
+    "precision50": 0.08985
+  },
+  "replayed": {
+    "ap50_fold_mean": 0.0293972034569307,
+    "recall50": 0.10828877005347594,
+    "precision50": 0.08901098901098901
+  }
+}

@@ -1,0 +1,20 @@
+Saved paired five-box outputs from fold 0
+Saved paired five-box outputs from fold 1
+Saved paired five-box outputs from fold 2
+Saved paired five-box outputs from fold 3
+Saved paired five-box outputs from fold 4
+Paired image bootstrap on matched cohort (2,000 resamples)
+Paired cohort results:
+              n_images  n_boxes  ap50_fold_mean  ap50_95_fold_mean  tp50   fp50  recall50  precision50  fp_per_image
+model
+all_images        3238      713        0.020125           0.004343  62.0  746.0  0.086957     0.076733      0.230389
+dedup             3238      713        0.022002           0.004282  64.0  783.0  0.089762     0.075561      0.241816
+dedup_stage1      3238      713        0.001083           0.000235   NaN    NaN       NaN          NaN           NaN
+Matched false-positive budget:
+     model  fp_budget   cutoff  tp50  fp50  recall50  precision50  fp_per_image
+all_images        746 0.969412    62   746  0.086957     0.076733      0.230389
+     dedup        746 0.971026    64   746  0.089762     0.079012      0.230389
+Proposal recall:
+ region      model  n_boxes  n_covered  proposal_recall50
+overall all_images      713        580           0.813464
+overall      dedup      713        584           0.819074

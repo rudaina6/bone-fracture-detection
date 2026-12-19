@@ -1,0 +1,13 @@
+Reproduced archived cap-ten point metrics for both cohorts and all four regions.
+                       cohort  region  n_images  n_boxes  cap     ap50  ap50_95   recall  precision       f1  recall_iou30  true_boxes  false_boxes  false_boxes_per_image
+                          all overall       817      176   10 0.020940 0.003572 0.073864   0.065000 0.069149      0.176136        13.0        187.0               0.228886
+                          all overall       817      176    5 0.021244 0.003653 0.073864   0.071429 0.072626      0.176136        13.0        169.0               0.206854
+without_known_near_duplicates overall       791      171   10 0.020116 0.003605 0.070175   0.065934 0.067989      0.163743        12.0        170.0               0.214918
+without_known_near_duplicates overall       791      171    5 0.020323 0.003672 0.070175   0.071006 0.070588      0.163743        12.0        157.0               0.198483
+                       cohort      metric       diff    diff_lo   diff_hi
+                          all        ap50   0.000304  -0.000440  0.001128
+                          all      recall   0.000000   0.000000  0.000000
+                          all false_boxes -18.000000 -37.000000 -3.000000
+without_known_near_duplicates        ap50   0.000207  -0.000558  0.001042
+without_known_near_duplicates      recall   0.000000   0.000000  0.000000
+without_known_near_duplicates false_boxes -13.000000 -30.000000 -1.000000

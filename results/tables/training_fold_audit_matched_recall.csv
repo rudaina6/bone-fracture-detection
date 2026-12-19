@@ -1,0 +1,91 @@
+method,target,model,positives,negatives,true_positives,false_positives,region,recall,specificity
+Matched on outer scores,0.75000,Region kernel,569,2678,434,781,overall,0.76274,0.70836
+Matched on outer scores,0.75000,Regional,569,2678,434,677,overall,0.76274,0.74720
+Matched on outer scores,0.75000,Shared,569,2678,434,754,overall,0.76274,0.71845
+Matched on outer scores,0.80000,Region kernel,569,2678,465,982,overall,0.81722,0.63331
+Matched on outer scores,0.80000,Regional,569,2678,465,908,overall,0.81722,0.66094
+Matched on outer scores,0.80000,Shared,569,2678,465,958,overall,0.81722,0.64227
+Matched on outer scores,0.85000,Region kernel,569,2678,489,1110,overall,0.85940,0.58551
+Matched on outer scores,0.85000,Regional,569,2678,489,1032,overall,0.85940,0.61464
+Matched on outer scores,0.85000,Shared,569,2678,489,1155,overall,0.85940,0.56871
+Threshold selected on inner folds,0.75000,Region kernel,569,2677,424,690,overall,0.74517,0.74225
+Threshold selected on inner folds,0.75000,Regional,569,2677,430,653,overall,0.75571,0.75607
+Threshold selected on inner folds,0.75000,Shared,569,2677,430,751,overall,0.75571,0.71946
+Threshold selected on inner folds,0.80000,Region kernel,569,2677,449,881,overall,0.78910,0.67090
+Threshold selected on inner folds,0.80000,Regional,569,2677,463,908,overall,0.81371,0.66081
+Threshold selected on inner folds,0.80000,Shared,569,2677,457,956,overall,0.80316,0.64288
+Threshold selected on inner folds,0.85000,Region kernel,569,2677,482,1109,overall,0.84710,0.58573
+Threshold selected on inner folds,0.85000,Regional,569,2677,483,1153,overall,0.84886,0.56929
+Threshold selected on inner folds,0.85000,Shared,569,2677,489,1273,overall,0.85940,0.52447
+Matched on outer scores,0.75000,Region kernel,305,720,230,286,hand,0.75410,0.60278
+Matched on outer scores,0.75000,Region kernel,46,210,36,40,hip,0.78261,0.80952
+Matched on outer scores,0.75000,Region kernel,170,1529,130,386,leg,0.76471,0.74755
+Matched on outer scores,0.75000,Region kernel,48,219,38,69,shoulder,0.79167,0.68493
+Matched on outer scores,0.75000,Regional,305,720,230,262,hand,0.75410,0.63611
+Matched on outer scores,0.75000,Regional,46,210,36,25,hip,0.78261,0.88095
+Matched on outer scores,0.75000,Regional,170,1529,130,317,leg,0.76471,0.79267
+Matched on outer scores,0.75000,Regional,48,219,38,73,shoulder,0.79167,0.66667
+Matched on outer scores,0.75000,Shared,305,720,230,275,hand,0.75410,0.61806
+Matched on outer scores,0.75000,Shared,46,210,36,74,hip,0.78261,0.64762
+Matched on outer scores,0.75000,Shared,170,1529,130,340,leg,0.76471,0.77763
+Matched on outer scores,0.75000,Shared,48,219,38,65,shoulder,0.79167,0.70320
+Matched on outer scores,0.80000,Region kernel,305,720,245,328,hand,0.80328,0.54444
+Matched on outer scores,0.80000,Region kernel,46,210,40,54,hip,0.86957,0.74286
+Matched on outer scores,0.80000,Region kernel,170,1529,140,518,leg,0.82353,0.66122
+Matched on outer scores,0.80000,Region kernel,48,219,40,82,shoulder,0.83333,0.62557
+Matched on outer scores,0.80000,Regional,305,720,245,321,hand,0.80328,0.55417
+Matched on outer scores,0.80000,Regional,46,210,40,39,hip,0.86957,0.81429
+Matched on outer scores,0.80000,Regional,170,1529,140,453,leg,0.82353,0.70373
+Matched on outer scores,0.80000,Regional,48,219,40,95,shoulder,0.83333,0.56621
+Matched on outer scores,0.80000,Shared,305,720,245,315,hand,0.80328,0.56250
+Matched on outer scores,0.80000,Shared,46,210,40,108,hip,0.86957,0.48571
+Matched on outer scores,0.80000,Shared,170,1529,140,469,leg,0.82353,0.69326
+Matched on outer scores,0.80000,Shared,48,219,40,66,shoulder,0.83333,0.69863
+Matched on outer scores,0.85000,Region kernel,305,720,260,369,hand,0.85246,0.48750
+Matched on outer scores,0.85000,Region kernel,46,210,41,55,hip,0.89130,0.73810
+Matched on outer scores,0.85000,Region kernel,170,1529,145,586,leg,0.85294,0.61674
+Matched on outer scores,0.85000,Region kernel,48,219,43,100,shoulder,0.89583,0.54338
+Matched on outer scores,0.85000,Regional,305,720,260,363,hand,0.85246,0.49583
+Matched on outer scores,0.85000,Regional,46,210,41,40,hip,0.89130,0.80952
+Matched on outer scores,0.85000,Regional,170,1529,145,527,leg,0.85294,0.65533
+Matched on outer scores,0.85000,Regional,48,219,43,102,shoulder,0.89583,0.53425
+Matched on outer scores,0.85000,Shared,305,720,260,388,hand,0.85246,0.46111
+Matched on outer scores,0.85000,Shared,46,210,41,110,hip,0.89130,0.47619
+Matched on outer scores,0.85000,Shared,170,1529,145,572,leg,0.85294,0.62590
+Matched on outer scores,0.85000,Shared,48,219,43,85,shoulder,0.89583,0.61187
+Threshold selected on inner folds,0.75000,Region kernel,305,720,225,267,hand,0.73770,0.62917
+Threshold selected on inner folds,0.75000,Region kernel,46,210,37,50,hip,0.80435,0.76190
+Threshold selected on inner folds,0.75000,Region kernel,170,1528,127,300,leg,0.74706,0.80366
+Threshold selected on inner folds,0.75000,Region kernel,48,219,35,73,shoulder,0.72917,0.66667
+Threshold selected on inner folds,0.75000,Regional,305,720,229,269,hand,0.75082,0.62639
+Threshold selected on inner folds,0.75000,Regional,46,210,37,36,hip,0.80435,0.82857
+Threshold selected on inner folds,0.75000,Regional,170,1528,129,285,leg,0.75882,0.81348
+Threshold selected on inner folds,0.75000,Regional,48,219,35,63,shoulder,0.72917,0.71233
+Threshold selected on inner folds,0.75000,Shared,305,720,234,275,hand,0.76721,0.61806
+Threshold selected on inner folds,0.75000,Shared,46,210,33,83,hip,0.71739,0.60476
+Threshold selected on inner folds,0.75000,Shared,170,1528,127,317,leg,0.74706,0.79254
+Threshold selected on inner folds,0.75000,Shared,48,219,36,76,shoulder,0.75000,0.65297
+Threshold selected on inner folds,0.80000,Region kernel,305,720,240,332,hand,0.78689,0.53889
+Threshold selected on inner folds,0.80000,Region kernel,46,210,39,62,hip,0.84783,0.70476
+Threshold selected on inner folds,0.80000,Region kernel,170,1528,132,401,leg,0.77647,0.73757
+Threshold selected on inner folds,0.80000,Region kernel,48,219,38,86,shoulder,0.79167,0.60731
+Threshold selected on inner folds,0.80000,Regional,305,720,248,339,hand,0.81311,0.52917
+Threshold selected on inner folds,0.80000,Regional,46,210,38,42,hip,0.82609,0.80000
+Threshold selected on inner folds,0.80000,Regional,170,1528,139,442,leg,0.81765,0.71073
+Threshold selected on inner folds,0.80000,Regional,48,219,38,85,shoulder,0.79167,0.61187
+Threshold selected on inner folds,0.80000,Shared,305,720,249,346,hand,0.81639,0.51944
+Threshold selected on inner folds,0.80000,Shared,46,210,36,110,hip,0.78261,0.47619
+Threshold selected on inner folds,0.80000,Shared,170,1528,134,410,leg,0.78824,0.73168
+Threshold selected on inner folds,0.80000,Shared,48,219,38,90,shoulder,0.79167,0.58904
+Threshold selected on inner folds,0.85000,Region kernel,305,720,260,405,hand,0.85246,0.43750
+Threshold selected on inner folds,0.85000,Region kernel,46,210,39,77,hip,0.84783,0.63333
+Threshold selected on inner folds,0.85000,Region kernel,170,1528,142,530,leg,0.83529,0.65314
+Threshold selected on inner folds,0.85000,Region kernel,48,219,41,97,shoulder,0.85417,0.55708
+Threshold selected on inner folds,0.85000,Regional,305,720,260,382,hand,0.85246,0.46944
+Threshold selected on inner folds,0.85000,Regional,46,210,40,50,hip,0.86957,0.76190
+Threshold selected on inner folds,0.85000,Regional,170,1528,145,617,leg,0.85294,0.59620
+Threshold selected on inner folds,0.85000,Regional,48,219,38,104,shoulder,0.79167,0.52511
+Threshold selected on inner folds,0.85000,Shared,305,720,260,413,hand,0.85246,0.42639
+Threshold selected on inner folds,0.85000,Shared,46,210,38,124,hip,0.82609,0.40952
+Threshold selected on inner folds,0.85000,Shared,170,1528,149,624,leg,0.87647,0.59162
+Threshold selected on inner folds,0.85000,Shared,48,219,42,112,shoulder,0.87500,0.48858

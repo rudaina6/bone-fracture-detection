@@ -1,0 +1,5 @@
+  region    n  n_pos  phase3_pr_auc  ensemble_pr_auc  delta_pr_auc  delta_pr_auc_lo  delta_pr_auc_hi  phase3_tp  ensemble_tp  phase3_fp  ensemble_fp
+    hand 1011    291       0.620264         0.626722      0.006459        -0.009402         0.023157        240          248        366          442
+     leg 1687    158       0.531158         0.555928      0.024770         0.005908         0.045094        118          123        375          405
+     hip  254     44       0.483611         0.532411      0.048799        -0.032929         0.119949         32           24         81           40
+shoulder  267     48       0.636385         0.627419     -0.008966        -0.070363         0.050356         39           31         93           59

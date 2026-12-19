@@ -1,0 +1,4 @@
+Fold 2: fitting HGB without the context ring on 29,601 windows
+Fold 2: tuning the linear reranker on its inner folds
+Fold 2: selected linear C=0.01
+Fold 2: saved 646,000 scores per variant in 552s

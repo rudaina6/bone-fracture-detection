@@ -1,0 +1,58 @@
+{
+  "source_commit": "11073ace578d3f6d4285bb8adc3328b364f75f5b",
+  "data_split": "train",
+  "outer_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 42,
+  "top_proposals": 1000,
+  "proposal_model": "Phase 7 round-0 cross-fitted linear SVM",
+  "reranker": "H-wc, uncalibrated HistGradientBoosting",
+  "reranker_config_by_fold": {
+    "0": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "1": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "2": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "3": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "4": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    }
+  },
+  "nms_iou": 0.3,
+  "score_cutoff": 0.9694119744214414,
+  "evaluation_iou": 0.5,
+  "box_limits": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    30,
+    50,
+    100
+  ],
+  "python": "3.11.17",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "scikit-image": "0.26.0",
+    "pandas": "3.0.6",
+    "opencv-python": "5.0.0.93"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "source_commit": "11073ac",
+  "data_split": "train",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 42,
+  "max_boxes": 5,
+  "nms_iou": 0.3,
+  "original_score_cutoff": 0.9694119744214414,
+  "base_features": 564,
+  "extra_features": 112,
+  "description": "Central 4x4 grid of fine cells, 6 unsigned gradient bins and 1 log mean magnitude per cell",
+  "fit_threads": 4,
+  "hgb_configs": {
+    "0": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "1": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "2": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "3": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    },
+    "4": {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20
+    }
+  },
+  "proposal_source": {
+    "fold0_before_suppression.npz": "7ec7ba892ea1a361a2240863b73e0808dfb1e23c9cffebd92e778847236c3012",
+    "fold1_before_suppression.npz": "a854a732fe80f4c5bd4025f8ed53cd7ea590d4f464654a88a83668aba00f7009",
+    "fold2_before_suppression.npz": "d51c4ed0340088b996c72caafae32f44faa4728dbcd9a34fd321216a55f4586a",
+    "fold3_before_suppression.npz": "1b8a7b739c73b8d22a02ebc4badde233d1f8265141195454dac320b420df70de",
+    "fold4_before_suppression.npz": "65bc95b9a20f8529e97309ed0986ed680778c6605528d109dadf0f9cd48cedff"
+  },
+  "primary_metric": "mean AP@50 across the five held-out training folds",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 0,
+  "python": "3.11.17",
+  "versions": {
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "scikit-image": "0.26.0",
+    "opencv-python": "5.0.0.93",
+    "pandas": "3.0.6"
+  }
+}

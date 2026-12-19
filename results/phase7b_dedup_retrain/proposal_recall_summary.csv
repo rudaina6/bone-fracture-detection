@@ -1,0 +1,13 @@
+region,model,n_boxes,n_covered,proposal_recall50
+hand,all_images,371,320,0.862533693
+hand,dedup,371,324,0.873315364
+hip,all_images,47,34,0.723404255
+hip,dedup,47,32,0.680851064
+leg,all_images,235,187,0.795744681
+leg,dedup,235,189,0.804255319
+other,all_images,10,6,0.600000000
+other,dedup,10,6,0.600000000
+overall,all_images,713,580,0.813464236
+overall,dedup,713,584,0.819074334
+shoulder,all_images,50,33,0.660000000
+shoulder,dedup,50,33,0.660000000

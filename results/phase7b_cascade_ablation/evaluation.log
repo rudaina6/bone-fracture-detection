@@ -1,0 +1,19 @@
+Saved four-way five-box predictions for fold 0
+Saved four-way five-box predictions for fold 1
+Saved four-way five-box predictions for fold 2
+Saved four-way five-box predictions for fold 3
+Saved four-way five-box predictions for fold 4
+Paired image bootstrap (2,000 resamples across all four variants)
+Four-way summary:
+            n_images  n_boxes  ap50_fold_mean  ap50_95_fold_mean
+model
+full            3238      713        0.022002           0.004282
+linear          3238      713        0.001167           0.000202
+no_context      3238      713        0.006444           0.001221
+stage1          3238      713        0.001083           0.000235
+Matched false-box budget:
+     model  fp_budget   cutoff  tp50  fp50  recall50  precision50  fp_per_image
+      full        783 0.969435    64   783  0.089762     0.075561      0.241816
+no_context        783 0.938133    31   783  0.043478     0.038084      0.241816
+    linear        783 1.533934    12   783  0.016830     0.015094      0.241816
+    stage1        783 1.840192    10   783  0.014025     0.012610      0.241816

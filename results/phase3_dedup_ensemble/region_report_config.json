@@ -1,0 +1,22 @@
+{
+  "regions": [
+    "hand",
+    "leg",
+    "hip",
+    "shoulder"
+  ],
+  "outer_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bootstrap_seed": 0,
+  "resamples_requested": 2000,
+  "threshold_source": "saved Phase 3 and ensemble predictions",
+  "input_sha256": {
+    "results\\phase3_dedup_ensemble\\out_of_fold_predictions.csv": "37645b6ab63695c65412a2bdd0e44b714a532f9b83df5f5fdd907585f488856e",
+    "results\\phase7b_dedup_retrain\\retained_training_images.csv": "892d91bf660b9f6037a53b98925be13c990ba0f60a2b4d482ed34b936db0dae4"
+  }
+}

@@ -1,0 +1,11 @@
+dimension,group,n_boxes,grid_reachable,in_top1000_proposals,any_saved_top10,matches_saved_top10,any_above_cutoff,matches_at_cutoff,reachable_missed_without_possible_suppression,rank_limit_losses_at_least
+overall,overall,748,702,609,227,227,85,85,180,87
+region,hand,389,374,336,130,130,51,51,90,52
+region,hip,49,45,36,15,15,3,3,11,2
+region,leg,250,223,198,74,74,30,30,55,30
+region,other,10,10,6,3,3,1,1,5,1
+region,shoulder,50,50,33,5,5,0,0,19,2
+size,"(19.747, 25.734]",187,182,,53,53,19,19,60,
+size,"(25.734, 35.223]",187,176,,66,66,25,25,24,
+size,"(35.223, 101.819]",187,174,,70,70,28,28,22,
+size,"(8.091000000000001, 19.747]",187,170,,38,38,13,13,74,

@@ -1,0 +1,30 @@
+              pr_auc_fold_mean  roc_auc_fold_mean     tp     fp     fn      tn    recall  precision  specificity     n  n_pos
+model
+ensemble              0.586854           0.819540  431.0  953.0  117.0  1737.0  0.786496   0.311416     0.645725  3238    548
+localization          0.348978           0.701959    NaN    NaN    NaN     NaN       NaN        NaN          NaN  3238    548
+phase3                0.574446           0.815359  436.0  923.0  112.0  1767.0  0.795620   0.320824     0.656877  3238    548
+
+Paired ranking differences (ensemble minus Phase 3)
+ metric  resamples     diff        lo       hi  p_two_sided
+ pr_auc       2000 0.012408 -0.002710 0.027973        0.097
+roc_auc       2000 0.004181 -0.007772 0.016039        0.451
+
+Selected weight counts
+localization_weight
+0.10    1
+0.15    1
+0.20    3
+0.25    1
+0.30    4
+0.35    4
+0.40    3
+0.45    4
+0.50    4
+
+Best fixed-weight points (descriptive)
+ localization_weight  mean_fold_ap
+                0.35      0.594595
+                0.30      0.594378
+                0.40      0.594178
+                0.25      0.592722
+                0.45      0.592524

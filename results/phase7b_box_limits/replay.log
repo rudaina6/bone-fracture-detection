@@ -1,0 +1,48 @@
+Building 1 training-image caches with 1 workers
+Cache pass complete: 1 built, 0 unavailable
+round-0 patches: 3511 positive windows {'hand': 1790, 'leg': 1117, 'hip': 305, 'shoulder': 244, 'other': 55}; negative pools of 40 per image (130640 windows); 15 s
+Stage 1 not0: scored 654 images
+Stage 1 not1: scored 653 images
+Stage 1 not2: scored 653 images
+Stage 1 not3: scored 653 images
+Stage 1 not4: scored 653 images
+Stage 1 not01: scored 1307 images
+Stage 1 not02: scored 1307 images
+Stage 1 not03: scored 1307 images
+Stage 1 not04: scored 1307 images
+Stage 1 not12: scored 1306 images
+Stage 1 not13: scored 1306 images
+Stage 1 not14: scored 1306 images
+Stage 1 not23: scored 1306 images
+Stage 1 not24: scored 1306 images
+Stage 1 not34: scored 1306 images
+Stage 1 not0: reusing cached proposals
+Stage 1 not1: reusing cached proposals
+Stage 1 not2: reusing cached proposals
+Stage 1 not3: reusing cached proposals
+Stage 1 not4: reusing cached proposals
+Stage 1 not01: reusing cached proposals
+Stage 1 not02: reusing cached proposals
+Stage 1 not03: reusing cached proposals
+Stage 1 not04: reusing cached proposals
+Stage 1 not12: reusing cached proposals
+Stage 1 not13: reusing cached proposals
+Stage 1 not14: reusing cached proposals
+Stage 1 not23: reusing cached proposals
+Stage 1 not24: reusing cached proposals
+Stage 1 not34: reusing cached proposals
+Fold 0: fixed H-wc model fit in 111s
+Fold 0: saved 654,000 scores before suppression in 125s
+Fold 1: fixed H-wc model fit in 106s
+Fold 1: saved 653,000 scores before suppression in 119s
+Fold 2: fixed H-wc model fit in 138s
+Fold 2: saved 653,000 scores before suppression in 176s
+Fold 3: fixed H-wc model fit in 230s
+Fold 3: saved 653,000 scores before suppression in 267s
+Fold 4: fixed H-wc model fit in 254s
+Fold 4: saved 653,000 scores before suppression in 295s
+Fold 0: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 0, 'boxes': 6540, 'same_box': 6540, 'exact_score_and_box': 6540, 'max_abs_score_diff_on_same_boxes': 0.0}
+Fold 1: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 1, 'boxes': 6530, 'same_box': 527, 'exact_score_and_box': 0, 'max_abs_score_diff_on_same_boxes': 0.3364214259628218}
+Fold 2: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 2, 'boxes': 6530, 'same_box': 622, 'exact_score_and_box': 0, 'max_abs_score_diff_on_same_boxes': 0.5247477905043559}
+Fold 3: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 3, 'boxes': 6530, 'same_box': 6530, 'exact_score_and_box': 6530, 'max_abs_score_diff_on_same_boxes': 0.0}
+Fold 4: evaluated limits [1, 5, 10, 15, 20, 30, 50, 100]; baseline check {'fold': 4, 'boxes': 6530, 'same_box': 540, 'exact_score_and_box': 0, 'max_abs_score_diff_on_same_boxes': 0.484390030888091}
